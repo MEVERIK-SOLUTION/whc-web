@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>WHC – Energie • Dotace • Reality • Aplikace</title>
+  <meta name="description" content="WHC propojuje energetiku, dotace, reality a software do aplikací, které dávají lidem reálná data a jasná rozhodnutí." />
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./src/styles/tokens.css" />
+  <link rel="stylesheet" href="./src/styles/base.css" />
+  <link rel="stylesheet" href="./src/styles/components.css" />
+  <link rel="stylesheet" href="./src/styles/apps.css" />
+</head>
+
+<body>
+  <div id="appShell">
+    <header id="appHeader"></header>
+    <main id="appMain" class="container" aria-live="polite"></main>
+    <footer id="appFooter"></footer>
+  </div>
+
+  <div id="toastRoot" class="toastRoot" aria-live="polite" aria-relevant="additions"></div>
+  <div id="modalRoot"></div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

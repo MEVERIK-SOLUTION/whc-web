@@ -1,0 +1,25 @@
+:root{
+  --bg: #ffffff;
+  --bg2:#f6f8fb;
+  --ink:#0b1220;
+  --muted:#556176;
+  --card: rgba(11,18,32,.04);
+  --stroke: rgba(11,18,32,.10);
+  --stroke2: rgba(11,18,32,.16);
+  --shadow: 0 12px 30px rgba(11,18,32,.10);
+  --radius: 18px;
+
+  /* Accent: modern teal/green */
+  --accent:#0ea5a4;
+  --accent2:#12b981;
+
+  --danger:#ef4444;
+  --warn:#f59e0b;
+  --ok:#10b981;
+
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+  --max: 1160px;
+
+  --grid: 12px;
+}

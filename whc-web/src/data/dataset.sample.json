@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "name": "WHC Sample Dataset",
+    "version": "1.0"
+  },
+  "rows": [
+    {
+      "id": 1,
+      "type": "byt",
+      "city": "Praha",
+      "area_m2": 62,
+      "price_czk": 8600000,
+      "tag": "good"
+    },
+    {
+      "id": 2,
+      "type": "dum",
+      "city": "Brno",
+      "area_m2": 140,
+      "price_czk": 12100000,
+      "tag": "avg"
+    },
+    {
+      "id": 3,
+      "type": "pozemek",
+      "city": "Písek",
+      "area_m2": 820,
+      "price_czk": 3150000,
+      "tag": "good"
+    },
+    {
+      "id": 4,
+      "type": "byt",
+      "city": "Ostrava",
+      "area_m2": 74,
+      "price_czk": 4250000,
+      "tag": "avg"
+    },
+    {
+      "id": 5,
+      "type": "dum",
+      "city": "Plzeň",
+      "area_m2": 168,
+      "price_czk": 13900000,
+      "tag": "good"
+    },
+    {
+      "id": 6,
+      "type": "komerce",
+      "city": "Praha",
+      "area_m2": 210,
+      "price_czk": 28500000,
+      "tag": "new"
+    }
+  ]
+}
